@@ -1,9 +1,10 @@
 # Kinetix Frontend Web
 
-Painel do fisioterapeuta em uma versao local funcional para abrir direto no navegador.
+Painel do fisioterapeuta em React + Vite.
 
 ## Como usar agora
-- Abra `frontend-web/index.html` no navegador
+- Rode `npm install`
+- Rode `npm run dev`
 - Entre com `fisio@kinetix.com` / `123456`
 - Navegue por Dashboard, Pacientes, Exercicios, Prescricoes e Agenda
 
