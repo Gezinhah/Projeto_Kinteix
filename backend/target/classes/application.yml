@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: kinetix-backend
+  datasource:
+    url: jdbc:sqlserver://localhost:1433;databaseName=kinetix;encrypt=false;trustServerCertificate=true
+    username: sa
+    password: sa123456
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.SQLServerDialect
+    open-in-view: false
+  flyway:
+    enabled: true
+
+server:
+  port: 8080
